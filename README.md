@@ -16,3 +16,9 @@ Needs a Mac with Apple silicon (M1 or later) and macOS 13 Ventura or later.
 
 To open a video: drop it on the window, or right click it in Finder › **Open With › Video Trimmer**, or › **Video
 Trimmer** at the bottom of the menu.
+
+## About
+
+Video Trimmer is a personal tool I made for my own work and share in case it's useful to someone else. It's free and
+provided as is, without warranty of any kind. Trimming never changes the video you open (unless you turn on *Replace
+the original file*, which moves the original to the Trash), but keep a copy of anything you can't afford to lose.
