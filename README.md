@@ -1,7 +1,10 @@
 # Video Trimmer
 
 A small Mac app that trims a video at exact frames: where you cut is where it cuts. Only the few frames around each cut
-are re-encoded; the rest is copied untouched. H.264, HEVC (iPhone HDR included) and ProRes, in MOV / MP4.
+are re-encoded; the rest is copied untouched. H.264, HEVC (iPhone HDR included) and ProRes, in MOV / MP4. WebM and AV1
+videos (from the web) open too: the part you keep is converted to an H.264 MP4.
+
+![Video Trimmer with a video open: the picture, In and Out on the timeline, and the Trim button](Video%20Trimmer%20Screenshot.png)
 
 This repository holds the downloads only. Once installed, the app updates itself: **Settings › check for updates**.
 
